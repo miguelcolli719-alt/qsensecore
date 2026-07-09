@@ -43,3 +43,46 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Firebase (credenciales - NUNCA SUBIR)
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+*.env
+.env.*
+!.env.example
+
+# Keys y certificados
+*.key
+*.pem
+*.p12
+*.jks
+keystore.jks
+
+# Firebase Functions
+functions/node_modules/
+functions/lib/
+functions/*.log
+functions/.env
+
+# Archivos de configuración local
+config.local.dart
+secrets.dart
+
+# GitHub Actions
+.github/
+
+# Windows
+*.exe
+*.dll
+
+# Mac
+*.dSYM
+"# Firebase (credenciales)" 
+"android/app/google-services.json" 
+"*.env" 
+"*.key" 
+"*.pem" 
+"*.jks" 
+"keystore.jks" 
+"functions/node_modules/" 
+"functions/lib/" 
